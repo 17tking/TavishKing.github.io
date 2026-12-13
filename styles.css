@@ -611,7 +611,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .timeline-item:nth-child(odd) {
-  padding-right: calc(50% + 40px);
+  padding-left: calc(50% + 40px);
   text-align: left;
 }
 
